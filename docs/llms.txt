@@ -4,9 +4,9 @@
 
 ## Pages
 
-- [Landing page](https://kr00x.github.io/optisentry/): what OptiSentry reads, how it works, the document library, the on-premise setup, measured test results and the free one-month pilot for machine builders.
-- [Impressum](https://kr00x.github.io/optisentry/impressum.html)
-- [Datenschutz](https://kr00x.github.io/optisentry/datenschutz.html)
+- [Landing page](https://optisentry.github.io/): what OptiSentry reads, how it works, the document library, the on-premise setup, measured test results and the free one-month pilot for machine builders.
+- [Impressum](https://optisentry.github.io/impressum.html)
+- [Datenschutz](https://optisentry.github.io/datenschutz.html)
 
 ## Contact
 
